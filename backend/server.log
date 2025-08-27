@@ -1,0 +1,171 @@
+INFO:     Will watch for changes in these directories: ['/workspace/project/bot/backend']
+INFO:     Uvicorn running on http://0.0.0.0:12001 (Press CTRL+C to quit)
+INFO:     Started reloader process [5682] using WatchFiles
+INFO:     Started server process [5686]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+Simple vector store initialized successfully
+Patient Care Chatbot API started successfully
+INFO:     127.0.0.1:44270 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46284 - "POST /api/upload-pdf HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51732 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51736 - "POST /api/set-age HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:49430 - "POST /api/chat HTTP/1.1" 200 OK
+WARNING:  WatchFiles detected changes in 'services/ai_service.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [5686]
+INFO:     Started server process [7210]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  WatchFiles detected changes in 'services/ai_service.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [7210]
+Simple vector store initialized successfully
+Patient Care Chatbot API started successfully
+INFO:     Started server process [7368]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  WatchFiles detected changes in 'services/ai_service.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [7368]
+Simple vector store initialized successfully
+Patient Care Chatbot API started successfully
+INFO:     Started server process [7444]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+Simple vector store initialized successfully
+Patient Care Chatbot API started successfully
+INFO:     127.0.0.1:50018 - "POST /api/chat HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:39942 - "POST /api/upload-pdf HTTP/1.1" 200 OK
+INFO:     127.0.0.1:39952 - "POST /api/chat HTTP/1.1" 200 OK
+WARNING:  WatchFiles detected changes in 'services/ai_service.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [7444]
+INFO:     Started server process [7822]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+Simple vector store initialized successfully
+Patient Care Chatbot API started successfully
+INFO:     127.0.0.1:47368 - "POST /api/chat HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:47384 - "POST /api/upload-pdf HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52074 - "POST /api/chat HTTP/1.1" 200 OK
+WARNING:  WatchFiles detected changes in 'services/ai_service.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [7822]
+INFO:     Started server process [8251]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  WatchFiles detected changes in 'services/ai_service.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [8251]
+Simple vector store initialized successfully
+Patient Care Chatbot API started successfully
+INFO:     Started server process [8327]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+Simple vector store initialized successfully
+Patient Care Chatbot API started successfully
+INFO:     127.0.0.1:52708 - "POST /api/chat HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52714 - "POST /api/upload-pdf HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52724 - "POST /api/chat HTTP/1.1" 422 Unprocessable Entity
+INFO:     127.0.0.1:44208 - "POST /api/upload-pdf HTTP/1.1" 200 OK
+DEBUG: Test mode: False, API key: demo_key_r...
+INFO:     127.0.0.1:44218 - "POST /api/chat HTTP/1.1" 200 OK
+WARNING:  WatchFiles detected changes in 'services/ai_service.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [8327]
+INFO:     Started server process [8641]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+Simple vector store initialized successfully
+Patient Care Chatbot API started successfully
+INFO:     127.0.0.1:45154 - "POST /api/chat HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:58916 - "POST /api/upload-pdf HTTP/1.1" 200 OK
+DEBUG: Test mode: True, API key: demo_key_r...
+DEBUG: Using test mode response for message: I have a headache and I am 25 years old. What should I do?
+INFO:     127.0.0.1:58932 - "POST /api/chat HTTP/1.1" 200 OK
+DEBUG: Test mode: True, API key: demo_key_r...
+DEBUG: Using test mode response for message: I have a cold and cough. What should I do?
+INFO:     127.0.0.1:36140 - "POST /api/chat HTTP/1.1" 200 OK
+WARNING:  WatchFiles detected changes in 'main.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [8641]
+INFO:     Started server process [9024]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+Simple vector store initialized successfully
+Patient Care Chatbot API started successfully
+INFO:     127.0.0.1:32780 - "POST /api/chat HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:32794 - "POST /api/upload-pdf HTTP/1.1" 200 OK
+DEBUG: PDF search results: 3 results
+DEBUG: Result 0: score=0.44333333333333336, content=Diarrhea - Adults: Oral rehydration solution Loperamide 2mg after each loose stool (max 8mg/day) BRA...
+DEBUG: Result 1: score=0.3655555555555555, content=Medical Treatment Guide Common Cold Treatment Symptoms: Runny nose, sore throat, cough, sneezing, mi...
+DEBUG: Result 2: score=0.15, content=compress Migraine - Adults: Sumatriptan 50-100mg at onset (prescription required) Acetaminophen 1000...
+DEBUG: PDF confidence: 0.44333333333333336
+DEBUG: Test mode: True, API key: demo_key_r...
+DEBUG: Using test mode response for message: I have a cold and cough. What should I do?
+INFO:     127.0.0.1:32798 - "POST /api/chat HTTP/1.1" 200 OK
+WARNING:  WatchFiles detected changes in 'main.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [9024]
+INFO:     Started server process [9312]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  WatchFiles detected changes in 'main.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [9312]
+Simple vector store initialized successfully
+Patient Care Chatbot API started successfully
+INFO:     Started server process [9388]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+Simple vector store initialized successfully
+Patient Care Chatbot API started successfully
+INFO:     127.0.0.1:50096 - "POST /api/chat HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:50102 - "POST /api/upload-pdf HTTP/1.1" 200 OK
+DEBUG: PDF search results: 3 results
+DEBUG: Result 0: score=0.44333333333333336, content=Diarrhea - Adults: Oral rehydration solution Loperamide 2mg after each loose stool (max 8mg/day) BRA...
+DEBUG: Result 1: score=0.3655555555555555, content=Medical Treatment Guide Common Cold Treatment Symptoms: Runny nose, sore throat, cough, sneezing, mi...
+DEBUG: Result 2: score=0.15, content=compress Migraine - Adults: Sumatriptan 50-100mg at onset (prescription required) Acetaminophen 1000...
+DEBUG: PDF confidence: 0.44333333333333336
+DEBUG: Test mode: True, API key: demo_key_r...
+DEBUG: Using test mode response for message: I have a cold and cough. What should I do?
+INFO:     127.0.0.1:50110 - "POST /api/chat HTTP/1.1" 200 OK
+DEBUG: PDF search results: 3 results
+DEBUG: Result 0: score=0.21000000000000002, content=Medical Treatment Guide Common Cold Treatment Symptoms: Runny nose, sore throat, cough, sneezing, mi...
+DEBUG: Result 1: score=0.21000000000000002, content=Diarrhea - Adults: Oral rehydration solution Loperamide 2mg after each loose stool (max 8mg/day) BRA...
+DEBUG: Result 2: score=0.15, content=compress Migraine - Adults: Sumatriptan 50-100mg at onset (prescription required) Acetaminophen 1000...
+DEBUG: PDF confidence: 0.21000000000000002
+DEBUG: Test mode: True, API key: demo_key_r...
+DEBUG: Using test mode response for message: What about headaches?
+INFO:     127.0.0.1:35282 - "POST /api/chat HTTP/1.1" 200 OK
+DEBUG: PDF search results: 3 results
+DEBUG: Result 0: score=0.41000000000000003, content=Medical Treatment Guide Common Cold Treatment Symptoms: Runny nose, sore throat, cough, sneezing, mi...
+DEBUG: Result 1: score=0.41000000000000003, content=Diarrhea - Adults: Oral rehydration solution Loperamide 2mg after each loose stool (max 8mg/day) BRA...
+DEBUG: Result 2: score=0.15, content=compress Migraine - Adults: Sumatriptan 50-100mg at onset (prescription required) Acetaminophen 1000...
+DEBUG: PDF confidence: 0.41000000000000003
+DEBUG: Test mode: True, API key: demo_key_r...
+DEBUG: Using test mode response for message: My child has a cold and cough
+INFO:     127.0.0.1:35274 - "POST /api/chat HTTP/1.1" 200 OK
+INFO:     10.2.45.9:33386 - "GET / HTTP/1.1" 200 OK
+INFO:     10.2.24.16:34130 - "GET / HTTP/1.1" 200 OK

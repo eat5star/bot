@@ -1,0 +1,28 @@
+{
+  "documents": [
+    {
+      "id": "doc_e189f574-0b30-49d0-a671-3f8043cbb210_0",
+      "content": "Medical Treatment Guide Common Cold Treatment Symptoms: Runny nose, sore throat, cough, sneezing, mild headache, low-grade fever Treatment for Adults (18+ years): Rest: Get plenty of sleep and avoid strenuous activities Hydration: Drink 8-10 glasses of water daily Pain Relief: Acetaminophen 500-1000mg every 6-8 hours (max 4000mg/day) Decongestants: Pseudoephedrine 30mg every 4-6 hours Treatment for Children (2-17 years): Rest: Ensure adequate sleep Hydration: Encourage frequent fluid intake Pain Relief: Childrens acetaminophen based on weight - 2-3 years: 80mg every 4-6 hours - 4-5 years: 120mg every 4-6 hours Honey: For children over 1 year, 1 teaspoon before bedtime Treatment for Infants (Under 2 years): Consult pediatrician immediately Saline drops for nasal congestion Cool-mist humidifier NO ASPIRIN: Never give aspirin to children under 18 Headache Treatment Tension Headache - Adults: Acetaminophen 500-1000mg every 6 hours Ibuprofen 200-400mg every 6-8 hours Apply cold or warm",
+      "page": "1-1",
+      "filename": "sample_medical_document.pdf",
+      "medical_relevance": 0.7000000000000001,
+      "chunk_index": 0
+    },
+    {
+      "id": "doc_e189f574-0b30-49d0-a671-3f8043cbb210_1",
+      "content": "compress Migraine - Adults: Sumatriptan 50-100mg at onset (prescription required) Acetaminophen 1000mg + Caffeine 65mg Rest in dark, quiet room Digestive Issues Upset Stomach - Adults: BRAT diet (Bananas, Rice, Applesauce, Toast) Ginger tea or ginger supplements Probiotics",
+      "page": "1-2",
+      "filename": "sample_medical_document.pdf",
+      "medical_relevance": 0.5,
+      "chunk_index": 1
+    },
+    {
+      "id": "doc_e189f574-0b30-49d0-a671-3f8043cbb210_2",
+      "content": "Diarrhea - Adults: Oral rehydration solution Loperamide 2mg after each loose stool (max 8mg/day) BRAT diet Important Safety Information Emergency Situations - Seek Immediate Medical Care: Difficulty breathing Chest pain Severe allergic reactions High fever (103F/39.4C) Age-Specific Warnings: Infants (0-2 years): Always consult pediatrician before any treatment Children (2-12 years): Use only pediatric formulations and dosing Adolescents (13-17 years): No aspirin due to Reyes syndrome risk Seniors (65+ years): May need reduced doses, consult healthcare provider Medical Disclaimer: This information is for educational purposes only and should not replace professional medical advice. Always consult with a qualified healthcare provider before starting any treatment, especially for children, pregnant women, or individuals with chronic medical conditions. Source: Compiled from CDC guidelines, AAP recommendations, and standard medical references.",
+      "page": "2-1",
+      "filename": "sample_medical_document.pdf",
+      "medical_relevance": 0.7000000000000001,
+      "chunk_index": 2
+    }
+  ]
+}
